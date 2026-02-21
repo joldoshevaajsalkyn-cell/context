@@ -1,0 +1,64 @@
+#home {
+  .home_tema {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    h1 {
+      font-size: 44px;
+      font-weight: 100;
+    }
+  }
+  .home {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    .list {
+      width: 400px;
+      height: 330px;
+      background-color: rgba(217, 217, 217, 1);
+      border-radius: 15px;
+      padding: 23px;
+      img {
+        width: 350px;
+        height: 200px;
+        border-radius: 5px;
+        object-fit: cover;
+      }
+      h5 {
+        color: black;
+        font-size: 25px;
+        font-weight: 300;
+      }
+      .botton {
+        // margin-top: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        h4 {
+          color: black;
+          font-size: 27px;
+          font-weight: 500;
+        }
+        button {
+          width: 154px;
+          height: 40px;
+          background-color: rgba(221, 170, 39, 1);
+          border: none;
+          border-radius: 6px;
+          color: white;
+          font-size: 20px;
+        }
+        .btnDel {
+          button {
+            width: 100px;
+            height: 40px;
+            background-color: red;
+            color: white;
+            font-size: 20px;
+          }
+        }
+      }
+    }
+  }
+}
